@@ -1,0 +1,6 @@
+************************
+
+
+change the URL in both popup subpatchers in automata.maxpat to those of your webserver containing the "automata" folder with PHP content
+
+you will have to enter your email address/password in this popup window. If you haven't done so already, make an email address for this project. 

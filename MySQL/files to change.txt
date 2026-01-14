@@ -1,0 +1,8 @@
+************************ vjmanzo.com/cv
+
+
+make a database on your server and upload this MySQL file as it is to your db
+
+. 
+
+Make note of the db address, username, and password. You'll need to hard code this data into the connect.php file in the PHP/automata/prog folder.
